@@ -21,6 +21,8 @@ migrate to a Slurm enabled HPC environment is explained.
     - With local EpiModelHIV-p
     - With `raw.output` and interactive module code run
 - Test `netsim_scenarios`
+    - link to EpiModel parameters vignette
+    - classic netsim with param_sc?
     - no scenario
     - simple scenarios
     - multi-step scenarios
